@@ -1,0 +1,27 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.autoclick.idlecannon'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.autoclick.idlecannon"
+        minSdk 30          // takeScreenshot() de l'accessibilité demande Android 11+
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
